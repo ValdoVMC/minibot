@@ -1,0 +1,9 @@
+# data.yaml
+path: C:/PROYECTOS/Practica4/dataset
+train: images/train
+val: images/val
+names:
+0: taza
+# etiqueta (labels/train/img001.txt), una linea por objeto: #
+class_id x_center y_center width height (normalizados 0-1) # 0
+0.512 0.438 0.305 0.412
